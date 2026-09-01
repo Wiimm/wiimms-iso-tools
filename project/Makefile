@@ -274,7 +274,7 @@ ALL_SOURCES	= $(patsubst %.o,%.c,$(UI_OBJECTS) $(C_OBJECTS) $(ASM_OBJECTS))
 #-------------------------------------------------------------------------------
 
 SHARE_PATH	= $(INSTALL_PATH)/share/wit
-INSTALL_SCRIPTS	= install.sh load-titles.sh
+INSTALL_SCRIPTS	= install.sh uninstall.sh load-titles.sh
 RM_FILES	+= $(INSTALL_SCRIPTS)
 SCRIPTS		= ./scripts
 TEMPLATES	= ./templates
